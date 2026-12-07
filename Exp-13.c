@@ -1,32 +1,16 @@
-// 4) Write a C program to check whether the given string is a palindrome or not. Assume the input string is "MADAM".
+// 1) 1. Program to display the value of a variable using a pointer.
 #include<stdio.h>
 int main()
 {
-    char str1[100], str2[100];
-    int i= 0;
-    printf("enter the string = ");
-    scanf("%s", &str1);
-    while(str1[i]!='\0')
-    {
-        i++;
-    }
-    for(int j= i-1; j>=0; j--)
-    {
-        str2[i-j-1]= str1[j];
-    }
-    str2[i]= '\0';
-    i= 0;
-    
-    if(str1[i]== str2[i])
-    {
-        printf("\npalindrome string");
-    }
-    else    
-    {
-        printf("\n not palindrome");
-    }
+    int a;
+    int *p, **q;
+    printf("insert val of a \n");
+    scanf("%d",&a);
+    p = &a;
+    q = &p;
+    printf("a= %d\n",**q);
     return 0;
 }
 // Output
-// enter the string = madam
-// palindrome string
+// insert val of a 
+// a= 5
